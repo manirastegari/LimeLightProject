@@ -1,5 +1,7 @@
 # Limelight Code Challenge
 
+**Author:** Mani Rastegari
+
 This repository contains solutions implemented in both Java and Node.js.
 
 - Challenge #1: Interesting Monitoring Windows (IMW) utilities `maxSum` and `minAvg`

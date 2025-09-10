@@ -7,6 +7,8 @@ import java.util.List;
 /**
  * Utility methods for Interesting Monitoring Windows (IMWs).
  * IMW: maximal contiguous subarray with no nulls.
+ * 
+ * @author Mani Rastegari
  */
 public class IMWUtils {
 	public static List<Integer> maxSum(List<Integer> input) {

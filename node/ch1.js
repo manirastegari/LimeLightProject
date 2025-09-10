@@ -1,3 +1,9 @@
+/**
+ * Limelight Code Challenge #1: Interesting Monitoring Windows (IMW) utilities
+ * 
+ * @author Mani Rastegari
+ */
+
 function splitIMWs(arr) {
   const windows = [];
   let start = 0;

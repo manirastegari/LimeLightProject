@@ -2,6 +2,11 @@ package limelight;
 
 import java.util.*;
 
+/**
+ * Test runner for Limelight code challenges.
+ * 
+ * @author Mani Rastegari
+ */
 public class TestRunner {
 	private static List<Integer> list(Integer... vals) {
 		return Arrays.asList(vals);

@@ -1,3 +1,9 @@
+/**
+ * Limelight Code Challenge #2: Two-sum existence utility
+ * 
+ * @author Mani Rastegari
+ */
+
 function hasPairSum(nums, target) {
   const seen = new Set();
   for (const n of nums) {

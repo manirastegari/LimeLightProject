@@ -1,3 +1,9 @@
+/**
+ * Test runner for Limelight code challenges
+ * 
+ * @author Mani Rastegari
+ */
+
 const { maxSum, minAvg } = require('./ch1');
 const { hasPairSum } = require('./ch2');
 
